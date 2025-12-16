@@ -1,0 +1,14 @@
+langchain
+streamlit
+tiktoken
+faiss-cpu
+protobuf
+sentence-transformers==2.2.2
+langchain_community
+langchain-google-genai
+jupyter
+langchain_experimental
+mysql-connector-python
+pymysql 
+sentence-transformers
+chromadb
