@@ -16,7 +16,7 @@ def get_few_shots_db_chain():
     llm = GoogleGenerativeAI(model="gemini-pro", temperature=0.2)
 
     db_user = "root"
-    db_password = "agabuga1234"
+    db_password = "" #db password
     db_host = "localhost"
     db_name = "atliq_tshirts"
 
